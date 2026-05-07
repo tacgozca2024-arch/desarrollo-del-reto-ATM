@@ -1,0 +1,109 @@
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  background: #e5e5e5;
+}
+
+.container{
+  width: 780px;
+  height: 500px;
+  background: linear-gradient(to right, #081124, #293478);
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+.saldo-screen{
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.top-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+
+.imagen{
+  width: 100px;
+  height: 45px;
+  object-fit: contain;
+}
+
+/* BOTON */
+
+.back-btn{
+  background: transparent;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  padding: 10px 25px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* CONTENIDO */
+
+.saldo-content{
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 25px;
+
+  text-align: center;
+}
+
+/* TEXTO */
+
+.small-text{
+  margin: 0;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+/* SALDO */
+
+#saldoTotal{
+  margin: 0;
+
+  font-size: 55px;
+  color: white;
+}
+
+/* CARD */
+
+.saldo-card{
+  width: 320px;
+
+  background: #f15d0d;
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: white;
+
+  backdrop-filter: blur(5px);
+}
+

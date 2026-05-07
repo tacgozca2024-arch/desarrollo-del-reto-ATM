@@ -1,0 +1,133 @@
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  background: #e5e5e5;
+}
+
+.container{
+  width: 780px;
+  height: 500px;
+  background: linear-gradient(to right, #cbcaca, #ebebeb);
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  color: rgb(5, 5, 5);
+  text-align: center;
+}
+.detalle-retiro{
+  width: 100%;
+  height: 100%;
+}
+
+/* TITULOS */
+
+.detalle-retiro h1{
+  text-align: center;
+  color: #555;
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.subtitulo{
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* CONTENIDO */
+
+.detalle-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 340px;
+}
+
+/* CAJA IZQUIERDA */
+
+.detalle-box{
+  width: 62%;
+  height: 100%;
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.top-info{
+  display: flex;
+  justify-content: space-between;
+  color: #777;
+  font-size: 14px;
+}
+
+.monto-box{
+  margin-top: 40px;
+  text-align: center;
+}
+
+.monto-box h3{
+  margin: 10px 0;
+  color: #555;
+}
+
+.monto-box h2{
+  font-size: 42px;
+  color: #2d3e9f;
+  margin: 0;
+}
+
+.cuenta-box{
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #666;
+}
+
+.voucher-btn{
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 2px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+/* BOTONES DERECHA */
+
+.detalle-right{
+  width: 32%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.retirar-btn{
+  height: 110px;
+  border-radius: 20px;
+  border: none;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.retirar-btn span{
+  font-size: 16px;
+}
+
+.azul{
+  background: linear-gradient(135deg, #1f2c70, #3f51b5);
+  color: white;
+}
+
+.blanco{
+  background: white;
+  border: 2px solid #ddd;
+  color: #2d3e9f;
+}

@@ -1,0 +1,162 @@
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  background: #e5e5e5;
+}
+
+.container{
+  width: 780px;
+  height: 500px;
+  background: linear-gradient(to right, #cbcaca, #ebebeb);
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+/* HEADER */
+
+.top-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.header-left{
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.header-left i{
+  font-size: 40px;
+  color: #f15d0d;
+}
+
+.small-text{
+  margin: 0;
+  font-size: 14px;
+  color: #777;
+}
+
+.header-left h3{
+  margin: 0;
+  font-size: 22px;
+  color: #555;
+}
+
+/* BOTON */
+
+.back-btn{
+  background: transparent;
+  border: 2px solid #999;
+  border-radius: 30px;
+  padding: 10px 25px;
+  color: #666;
+  cursor: pointer;
+}
+
+
+.retiro-box {
+  margin-top: 20px;
+  background: #bebebe;
+  border-radius: 15px;
+  padding: 20px;
+  color: #333;
+}
+
+/* INFO */
+.billetes-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.billetes-info span {
+  font-weight: bold;
+  color: #2d3e9f;
+}
+
+.horario {
+  margin-left: auto;
+  font-size: 12px;
+  color: #666;
+}
+
+/* CONTENIDO */
+.retiro-content {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.left {
+  width: 45%;
+}
+
+.left input {
+  width: 189px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+#confirmarBtn {
+  width: 210px;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #f15d0d;
+  color: rgb(82, 32, 32);
+  cursor: pointer;
+}
+
+/* BOTONES */
+.right {
+  width: 45%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.monto-btn {
+  background: linear-gradient(135deg, #2d3e9f, #3f51b5);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.monto-btn:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+.retiro-footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ver-saldo {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+

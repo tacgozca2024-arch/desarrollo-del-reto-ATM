@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS/retiro.css">
+    <title>retiro</title>
+</head>
+<body>
+    <div class="container">
+       <div class="top-header">
+
+    <div class="header-left">
+      <i class="bi bi-cash-stack"></i>
+
+      <div>
+        <p class="small-text">Retiro de efectivo</p>
+        <h3>Ingresa o selecciona el monto a retirar</h3>
+      </div>
+    </div>
+
+    <button class="back-btn" id="BackBtn">
+        <i class="bi bi-arrow-left"></i>
+      VOLVER
+    </button>
+    
+
+  </div>
+
+  <div class="retiro-box">
+
+  <!-- INFO SUPERIOR -->
+  <div class="billetes-info">
+    <p>Billetes disponibles aquí:</p>
+    <span>S/ 20</span>
+    <span>S/ 50</span>
+
+    <div class="horario">
+      <p>🕒 6 am a 10 pm hasta S/ 3,000</p>
+      <p>🕒 10 pm a 6 am hasta S/ 500</p>
+    </div>
+  </div>
+
+  <!-- CONTENIDO -->
+  <div class="retiro-content">
+
+    <!-- INPUT -->
+    <div class="left">
+      <label>Ingresar monto</label>
+      <input type="number" id="monto" placeholder="S/ 0">
+
+      <button id="confirmarBtn" disabled>Confirmar</button>
+    </div>
+
+    <!-- BOTONES -->
+    <div class="right">
+      <button class="monto-btn">S/ 20</button>
+      <button class="monto-btn">S/ 50</button>
+      <button class="monto-btn">S/ 100</button>
+      <button class="monto-btn">S/ 150</button>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="retiro-footer">
+    <div>
+      <p class="small-text">Cuenta:</p>
+      <p>Ahorros Soles S/</p>
+    </div>
+
+    <div>
+  <p class="small-text">Saldo disponible:</p>
+  <p id="saldoTexto">••••••</p>
+
+
+<button class="ver-saldo" id="verSaldoBtn">👁 Ver saldo</button>
+
+</div>
+
+
+    </div>
+
+    <script src="JS/retiro.js"></script>
+</body>
+</html>

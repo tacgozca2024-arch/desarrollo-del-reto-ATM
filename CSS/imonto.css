@@ -1,0 +1,119 @@
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  background: #e5e5e5;
+}
+
+.container{
+  width: 780px;
+  height: 500px;
+  background: linear-gradient(to right, #081124, #293478);
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+
+.imagen{
+  width: 100px;
+  height: 45px;
+  object-fit: contain;
+  display: block;
+  margin-right: auto;
+}
+
+.insertaMonto{
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  height: 100%;
+}
+
+
+
+/* INPUT */
+
+.montoIngreso{
+  width: 200px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 15px;
+  font-size: 24px;
+  text-align: center;
+  outline: none;
+}
+
+/* BOTON */
+
+.confirmarIngresoBtn{
+  width: 250px;
+  padding: 15px;
+  border: none;
+  margin-top: 20px;
+  border-radius: 30px;
+  background: #f15d0d;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.confirmarIngresoBtn:hover:hover{
+  transform: scale(1.05);
+}
+
+.saldoVer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+
+  margin-top: 40px;
+}
+
+/* INFO */
+
+.saldo-info{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.small-text{
+  margin: 0;
+  font-size: 16px;
+  color: white;
+}
+
+#saldoTexto{
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+/* BOTON */
+
+.ver-saldo{
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 15px;
+
+  background: white;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}

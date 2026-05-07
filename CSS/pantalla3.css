@@ -1,0 +1,41 @@
+body{
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  background: #e5e5e5;
+}
+
+.container{
+  width: 780px;
+  height: 500px;
+
+  background: linear-gradient(to right, #081124, #293478);
+  border-radius: 20px;
+
+  padding: 20px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  color: white;
+}
+
+.left{
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: left;
+
+  height: 100%;
+}
+
+hr{
+    width: 150px;
+    margin-left: 0;
+}
