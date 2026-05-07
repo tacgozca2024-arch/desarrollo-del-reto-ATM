@@ -125,7 +125,7 @@ Flujo de operación dinámico
 
 🚀 Deploy
 Puedes visualizar el proyecto aquí:
-[(Pega aquí tu link de GitHub Pages)](https://tacgozca2024-arch.github.io/desarrollo-del-reto-ATM/index.html)
+https://tacgozca2024-arch.github.io/desarrollo-del-reto-ATM/index.html
 
 👨‍💻 Autor
 Desarrollado por Eduardo Gozalo Campos 🚀
